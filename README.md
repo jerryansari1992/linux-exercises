@@ -1,0 +1,2 @@
+# linux-exercises
+Study notes
